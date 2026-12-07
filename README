@@ -1,0 +1,19 @@
+LaunchPad
+
+A custom Windows game launcher built for single-player, offline-first game libraries, optional performance boosting, UI customization, and optional extra tools.
+
+1. Download `LaunchPad_v1.2.2_Setup.exe` from the release page.
+2. Run the installer and follow the setup prompts.
+3. On the Screen Recording Dependency page, choose whether to check Auto-install FFmpeg for built-in screen recording (installs FFmpeg via `winget` for the optional screen recorder) or leave it unchecked for a minimal offline setup.
+4. Launch LaunchPad from your Start Menu or desktop shortcut.
+
+Features:
+- Multi-Storefront & Local Library: Automatically detects installed games across Steam, Epic Games Store, GOG, Ubisoft Connect, Battle.net/EA, custom executables, emulator ROM profiles, and an optional watch folder.
+- Offline-First Design: Keeps your library, cover cache, and settings local (`%LOCALAPPDATA%\LaunchPad`), with online lookups gated behind optional online mode toggles.
+- Game Boost & Session Tracking: Supports optional high-performance power plan / CPU priority boosting alongside playtime and launch tracking.
+- UI Customization: Includes theme and accent options, layout presets, card detail toggles, and filter presets.
+- Optional Modules: Toggleable online mode/catalog picks, quick overlay browser, and FFmpeg-powered screen recording.
+
+Make sure to note:
+- Windows SmartScreen may show a prompt on first run for unsigned standalone installers; select More info -> Run anyway if you trust the release.
+- Local settings, library data, and cached cover art are stored in `%LOCALAPPDATA%\LaunchPad`.
